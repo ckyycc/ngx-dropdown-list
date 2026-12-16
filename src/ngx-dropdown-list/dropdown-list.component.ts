@@ -1,4 +1,4 @@
-import {Component, ElementRef, EventEmitter, Input, Output, ViewChild} from '@angular/core';
+import {Component, ElementRef, EventEmitter, Input, Output, ViewChild, ChangeDetectionStrategy} from '@angular/core';
 import {clearAllSelection, getFirstSelectedItem, stopPropagationAndDefault} from './utils/util';
 import { AnchorComponent } from './anchor/anchor.component';
 import { DropdownComponent } from './dropdown/dropdown.component';
@@ -30,6 +30,7 @@ import { DropdownComponent } from './dropdown/dropdown.component';
     </span>
   `,
   styleUrls: ['./dropdown-list.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports:[AnchorComponent, DropdownComponent]
 })
 

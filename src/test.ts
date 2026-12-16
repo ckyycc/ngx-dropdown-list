@@ -1,20 +1,5 @@
-// This file is required by karma.conf.js and loads recursively all the .spec and framework files
-
-import { getTestBed } from '@angular/core/testing';
-import {
-  BrowserTestingModule,
-  platformBrowserTesting
-} from '@angular/platform-browser/testing';
-
-// First, initialize the Angular testing environment.
-getTestBed().initTestEnvironment(
-  BrowserTestingModule,
-  platformBrowserTesting(),
-  {
-    errorOnUnknownElements: true,
-    errorOnUnknownProperties: true
-  }
-);
-
-// Import all test files directly
-import './ngx-dropdown-list/utils/util.spec';
+// Test environment setup. The Angular unit-test builder (Vitest) initializes
+// the TestBed environment automatically and discovers *.spec.ts files, so only
+// polyfills are loaded here.
+import 'zone.js';
+import 'zone.js/testing';

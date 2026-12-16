@@ -1,4 +1,4 @@
-import {Component, EventEmitter, Input, Output} from '@angular/core';
+import {Component, EventEmitter, Input, Output, ChangeDetectionStrategy} from '@angular/core';
 import {SelectionItem} from '../types';
 import {isNumber} from '../utils/util';
 import { CommonModule, DecimalPipe } from '@angular/common';
@@ -17,6 +17,7 @@ import { CommonModule, DecimalPipe } from '@angular/common';
       </ng-container>
     </label>`,
   styleUrls: ['./item.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [ DecimalPipe, CommonModule ]
 
 })

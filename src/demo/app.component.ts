@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { DropdownListComponent } from '../ngx-dropdown-list';
 
 @Component({
@@ -6,6 +6,7 @@ import { DropdownListComponent } from '../ngx-dropdown-list';
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss'],
   imports: [DropdownListComponent],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: true
 })
 export class AppComponent {
