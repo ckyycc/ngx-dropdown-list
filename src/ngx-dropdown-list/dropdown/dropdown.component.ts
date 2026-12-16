@@ -1,4 +1,4 @@
-import {Component, ElementRef, EventEmitter, Input, OnChanges, Output, SimpleChanges, ViewChild} from '@angular/core';
+import {Component, ElementRef, EventEmitter, Input, OnChanges, Output, SimpleChanges, ViewChild, ChangeDetectionStrategy} from '@angular/core';
 import {clearAllSelection, getFirstSelectedItem, hasGroup, stopPropagationAndDefault} from '../utils/util';
 import { CommonModule } from '@angular/common';
 import { InputFilterComponent } from '../filter/input-filter.component';
@@ -28,6 +28,7 @@ import { GroupItemComponent } from '../group-item/group-item.component';
     </span>
   `,
   styleUrls: ['./dropdown.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [ CommonModule, InputFilterComponent, ItemComponent, GroupItemComponent ]
 
 })

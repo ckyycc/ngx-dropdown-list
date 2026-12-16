@@ -1,4 +1,4 @@
-import {Component, Input} from '@angular/core';
+import {Component, Input, ChangeDetectionStrategy} from '@angular/core';
 import {SelectionGroupItems} from '../types';
 
 @Component({
@@ -6,6 +6,7 @@ import {SelectionGroupItems} from '../types';
   template: `
     <label class="dropdown-item dropdown-item-group" (mousedown)="onItemGroupClick($event)">{{item.group}}</label>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./group-item.component.scss']
 })
 

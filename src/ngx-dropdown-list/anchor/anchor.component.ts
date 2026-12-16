@@ -1,4 +1,4 @@
-import {Component, ElementRef, EventEmitter, Input, Output, ViewChild} from '@angular/core';
+import {Component, ElementRef, EventEmitter, Input, Output, ViewChild, ChangeDetectionStrategy} from '@angular/core';
 import {stopPropagationAndDefault, isNumber} from '../utils/util';
 import {CommonModule, DecimalPipe} from '@angular/common';
 
@@ -12,6 +12,7 @@ import {CommonModule, DecimalPipe} from '@angular/common';
   `,
   styleUrls: ['./anchor.component.scss'],
   imports: [CommonModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [DecimalPipe]
 })
 
